@@ -54,7 +54,7 @@ export async function POST(request: NextRequest) {
 
     // ── Auto-generated code path ──────────────────────────────────────────────
     // Insert with temp code → get DB id → re-derive Base62 code from id
-    const tempCode = `tmp_${generateRandom()}`;
+    const tempCode = `t_${generateRandom()}`;
 
     const [inserted] = await db
       .insert(urls)
